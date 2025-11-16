@@ -1,0 +1,153 @@
+// Static furniture items data for MVP
+export const furnitureItemsData = [
+  {
+    id: "1",
+    name: "PVC Bed",
+    category: "Bedroom",
+    description: "Premium quality PVC bed with modern design and durable construction",
+    pricePerSqft: "150",
+    imageUrl: "/placeholder-bed.jpg",
+    featured: 1,
+  },
+  {
+    id: "2",
+    name: "TV Unit",
+    category: "Living Room",
+    description: "Elegant TV unit with storage compartments and cable management",
+    pricePerSqft: "180",
+    imageUrl: "/placeholder-tv-unit.jpg",
+    featured: 1,
+  },
+  {
+    id: "3",
+    name: "Kitchen Loft",
+    category: "Kitchen",
+    description: "Space-saving kitchen loft with premium UPVC finish",
+    pricePerSqft: "200",
+    imageUrl: "/placeholder-kitchen.jpg",
+    featured: 1,
+  },
+  {
+    id: "4",
+    name: "Crockery Unit",
+    category: "Dining",
+    description: "Beautiful crockery display unit with glass doors",
+    pricePerSqft: "170",
+    imageUrl: "/placeholder-crockery.jpg",
+    featured: 1,
+  },
+  {
+    id: "5",
+    name: "Ceiling POP",
+    category: "Ceiling",
+    description: "Modern POP ceiling design for elegant interiors",
+    pricePerSqft: "120",
+    imageUrl: "/placeholder-ceiling.jpg",
+    featured: 0,
+  },
+  {
+    id: "6",
+    name: "Wardrobe",
+    category: "Bedroom",
+    description: "Spacious wardrobe with sliding doors and interior lighting",
+    pricePerSqft: "190",
+    imageUrl: "/placeholder-wardrobe.jpg",
+    featured: 0,
+  },
+  {
+    id: "7",
+    name: "Study Table",
+    category: "Study",
+    description: "Compact study table with storage drawers",
+    pricePerSqft: "140",
+    imageUrl: "/placeholder-study.jpg",
+    featured: 0,
+  },
+  {
+    id: "8",
+    name: "Modular Kitchen",
+    category: "Kitchen",
+    description: "Complete modular kitchen solution with premium fittings",
+    pricePerSqft: "220",
+    imageUrl: "/placeholder-modular-kitchen.jpg",
+    featured: 0,
+  },
+];
+
+export const servicesData = [
+  {
+    id: "1",
+    title: "PVC Furniture",
+    description: "Durable and stylish PVC furniture for modern homes",
+    icon: "Sofa",
+  },
+  {
+    id: "2",
+    title: "UPVC Furniture",
+    description: "Premium UPVC furniture with superior finish",
+    icon: "Armchair",
+  },
+  {
+    id: "3",
+    title: "Kitchen Loft",
+    description: "Space-saving kitchen loft designs",
+    icon: "ChefHat",
+  },
+  {
+    id: "4",
+    title: "Ceiling POP",
+    description: "Modern ceiling designs with POP work",
+    icon: "Home",
+  },
+  {
+    id: "5",
+    title: "Crockery Units",
+    description: "Elegant display units for your dining space",
+    icon: "UtensilsCrossed",
+  },
+  {
+    id: "6",
+    title: "Custom Design",
+    description: "Tailored furniture solutions for your needs",
+    icon: "Pencil",
+  },
+];
+
+export const galleryData = [
+  {
+    id: "1",
+    title: "Modern Bedroom Setup",
+    imageUrl: "/placeholder-gallery-1.jpg",
+    category: "Bedroom",
+  },
+  {
+    id: "2",
+    title: "Luxury Kitchen",
+    imageUrl: "/placeholder-gallery-2.jpg",
+    category: "Kitchen",
+  },
+  {
+    id: "3",
+    title: "Elegant Living Room",
+    imageUrl: "/placeholder-gallery-3.jpg",
+    category: "Living Room",
+  },
+  {
+    id: "4",
+    title: "Contemporary Dining",
+    imageUrl: "/placeholder-gallery-4.jpg",
+    category: "Dining",
+  },
+  {
+    id: "5",
+    title: "Study Room Design",
+    imageUrl: "/placeholder-gallery-5.jpg",
+    category: "Study",
+  },
+  {
+    id: "6",
+    title: "Custom Wardrobe",
+    imageUrl: "/placeholder-gallery-6.jpg",
+    category: "Bedroom",
+  },
+];
